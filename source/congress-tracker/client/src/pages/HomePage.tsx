@@ -134,7 +134,7 @@ export default function HomePage() {
             </div>
             <h3 className="font-bold text-foreground mb-2">Political Compass</h3>
             <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
-              Visualize ideological diversity by plotting each member of Congress on a two‑dimensional map, using scores derived from roll‑call voting patterns, interest‑group ratings, bill sponsorships, media behavior, and major campaign donors.
+              Visualize ideological diversity by plotting each member of Congress on a two‑dimensional map, using scores derived from roll‑call voting patterns, interest‑group ratings, bill sponsorships, committee assignments, and major campaign donors.
             </p>
             <div className="flex items-center gap-1 mt-4 text-xs text-primary font-semibold group-hover:gap-2 transition-all">
               View the compass <ArrowRight className="w-3.5 h-3.5" />
