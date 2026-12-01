@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
 import { getStats, getRecentVotes, getCongressVoteCounts, getCurrentMembers } from "@/lib/dataService";
 import { Badge } from "@/components/ui/badge";
-import { Users, Map, HelpCircle, ArrowRight, Vote, ExternalLink, ScrollText } from "lucide-react";
+import { Users, Map, HelpCircle, ArrowRight, Vote, ExternalLink, ScrollText, BookOpen } from "lucide-react";
 
 // 119th Congress: Jan 3, 2025 → Jan 3, 2027
 const CONGRESS_START = new Date("2025-01-03").getTime();
@@ -168,6 +168,23 @@ export default function HomePage() {
             </p>
             <div className="flex items-center gap-1 mt-4 text-xs text-primary font-semibold group-hover:gap-2 transition-all">
               View ballot measures <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+          </div>
+        </Link>
+
+        <Link href="/about" className="sm:col-span-2 md:col-span-4">
+          <div className="group bg-card border border-border rounded-xl p-4 md:p-6 cursor-pointer hover:border-primary/50 hover:bg-card/80 transition-colors h-full flex flex-col sm:flex-row sm:items-center gap-4">
+            <div className="w-10 h-10 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+              <BookOpen className="w-5 h-5 text-primary" />
+            </div>
+            <div className="flex-1">
+              <h3 className="font-bold text-foreground mb-1">Methodology</h3>
+              <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
+                How every score on the site is calculated, where the data come from, and the new ideology score in development that weighs what members say alongside how they vote.
+              </p>
+            </div>
+            <div className="flex items-center gap-1 text-xs text-primary font-semibold group-hover:gap-2 transition-all shrink-0">
+              Read the methodology <ArrowRight className="w-3.5 h-3.5" />
             </div>
           </div>
         </Link>
