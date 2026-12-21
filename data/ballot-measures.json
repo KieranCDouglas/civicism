@@ -2362,7 +2362,7 @@
     "category": "fiscal_tax",
     "partisan": true,
     "conservativeDirection": true,
-    "type": "Citizen-Initiated State Statute",
+    "type": "Indirect Initiative State Statute",
     "status": "Passed",
     "result": "Passed",
     "electionDate": "2026-11-03",
